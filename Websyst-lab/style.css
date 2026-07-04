@@ -1,0 +1,41 @@
+body{
+
+    font-family:Arial;
+
+    background:#f4f4f4;
+
+    text-align:center;
+
+    margin:40px;
+
+}
+
+h1{
+
+    color:#0d6efd;
+
+}
+
+.gallery{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:30px;
+
+}
+
+.gallery img{
+
+    width:350px;
+
+    border-radius:8px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+
+}
